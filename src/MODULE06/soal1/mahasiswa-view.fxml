@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox prefHeight="360.0" prefWidth="420.0"
+      xmlns="http://javafx.com/javafx/26"
+      xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="MODULE06.soal1.MahasiswaController">
+
+    <TableView fx:id="tabelMahasiswa" VBox.vgrow="ALWAYS">
+        <columns>
+            <TableColumn fx:id="kolomNim" text="NIM"/>
+            <TableColumn fx:id="kolomNama" text="Nama"/>
+        </columns>
+    </TableView>
+
+</VBox>
